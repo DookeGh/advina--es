@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhação UwU</title>
+    <script src="processoadv.js"></script>
+    <link rel="stylesheet" href="advinacaobunita.css">
+</head>
+<body>
+    <header>
+        <h1>Jogo de advinhação do Nugget</h1>
+        <p> tente advinhar um número entre 1 a 100 com apenas 10 tentativas, a cada erro você rebera uma dica.</p>
+        <h2> IMPORTANTE: se você acertar ou usar todas suas tentativas a página reiniciará.</h2>
+    </header>
+    <article>
+    <label for="palpite">Palpite</label>
+    <input type="number" id="palpite">
+
+    <button onclick="chutesmassa()">Chute</button>
+    <p id="numeotent"></p>
+    <p id="dica"></p>
+    <p id="ganador"></p>
+    </article>
+</body>
+</html>

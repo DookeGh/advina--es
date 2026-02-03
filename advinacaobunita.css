@@ -1,0 +1,49 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-image:
+  linear-gradient(rgba(196, 235, 250, 0.89), rgba(255, 202, 28, 0.726)),
+  url("nurget.jpg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+header{
+    text-align: center;
+}
+header h1{
+    font-size: 50px;
+    margin-top: 50px;
+    margin-right: 20px;
+}
+header h2{
+    color: red;
+    padding: 5px;
+    margin-bottom: 15px;
+    margin-left: 250px;
+    margin-right: 250px;
+    border: 3px solid;
+    border-radius: 15px;
+    box-shadow: 0 8px 13px rgb(88, 0, 0);
+    background-color: rgba(212, 232, 240, 0.7);
+}
+header p{
+    font-size: 20px;
+}
+article{
+    padding: 5px;
+    margin-top: 100px;
+    margin-bottom: 15px;
+    margin-left: 250px;
+    margin-right: 250px;
+    text-align: center;
+    border: 5px solid;
+    background-color: rgba(190, 184, 128, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 8px 13px rgb(89, 99, 62);
+}
